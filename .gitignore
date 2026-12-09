@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime caches and outputs
+eh_shallow/_cache/
+eh_shallow/out/
+outputs/
+out/
+
+# Local scratch and notebooks
+data/
+notebooks/
+figtools/_data/
+tools/.citecache.json
