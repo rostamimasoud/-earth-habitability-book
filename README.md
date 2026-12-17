@@ -14,7 +14,6 @@ itself is not distributed here.
 - `scripts/` — cluster setup and analysis scripts
 - `tests/` — package tests
 - `figtools/` — figure generation scripts
-- `tools/` — build and checking scripts
 - `environment.yml`, `pyproject.toml`, `requirements.txt` — environment
 
 ## Running the model

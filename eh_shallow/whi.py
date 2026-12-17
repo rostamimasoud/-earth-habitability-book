@@ -26,11 +26,10 @@ from . import chs, data, emulator, grid, plots
 # from a separate, as-yet unpublished aquifer study and are NOT distributed with
 # this code (available from the corresponding author on reasonable request). Point
 # these at your local copies via the EH_WHI_PATH / EH_WHI_PRED_DIR environment
-# variables; the defaults are the authors' local paths and will not exist elsewhere.
-WHI_PATH = os.environ.get(
-    "EH_WHI_PATH", "/home/bijanf/Documents/MR_gwasser/model_output/UQ/ICWHI_P.tif")
-PRED_DIR = os.environ.get(
-    "EH_WHI_PRED_DIR", "/home/bijanf/Documents/MR_gwasser_cluster_cache/Predictors_full")
+# variables. No default paths are baked in, so a missing variable falls through
+# to the released derivative field below.
+WHI_PATH = os.environ.get("EH_WHI_PATH", "")
+PRED_DIR = os.environ.get("EH_WHI_PRED_DIR", "")
 
 # Released, redistributable derivative: the WHI resampled to the 0.5-deg model grid
 # (raw values; ocean / no-data = NaN). This lets the WHI-dependent figures reproduce
